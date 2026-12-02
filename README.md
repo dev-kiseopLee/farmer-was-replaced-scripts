@@ -1,2 +1,20 @@
-# farmer-was-replaced-scripts
-My Python scripts for the game The Farmer Was Replaced
+# 농부는 대체되었다
+
+농부는 대체되었다 게임용 파이썬 스크립트 모음입니다.
+
+## 구성
+- `harvest/` : 작물 수확 자동화
+- `maze/` : 미로 탐색
+- `notes.md` : 배운 점 정리
+
+## 사용법
+1. 게임 내 코드 에디터를 엽니다.
+2. 원하는 스크립트 내용을 복사해 붙여넣고 실행합니다.
+
+## 진행 상황
+- [ ] 기본 수확 루프
+- [ ] 호박 최적화
+- [ ] 미로 해결
+
+## 참고
+- 게임: Steam의 The Farmer Was Replaced
